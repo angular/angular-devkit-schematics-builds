@@ -1,6 +1,6 @@
 {
   "name": "@angular-devkit/schematics",
-  "version": "22.4.0-next.1+sha-aee0bf2",
+  "version": "22.4.0-next.1+sha-1dce08e",
   "description": "Angular Schematics - Library",
   "main": "src/index.js",
   "typings": "src/index.d.ts",
@@ -38,7 +38,7 @@
     "tooling"
   ],
   "dependencies": {
-    "@angular-devkit/core": "github:angular/angular-devkit-core-builds#aee0bf2",
+    "@angular-devkit/core": "github:angular/angular-devkit-core-builds#1dce08e",
     "jsonc-parser": "3.3.1",
     "magic-string": "1.5.0",
     "ora": "10.0.0",
